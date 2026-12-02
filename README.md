@@ -1,6 +1,6 @@
 # React_Carousel1
 ## Ex05 Image Carousel
-## Date:31-08-2026
+## Date:30-11-2026
 ## AIM
 To create a Image Carousel using React
 
