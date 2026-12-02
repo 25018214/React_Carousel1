@@ -1,6 +1,8 @@
 # React_Carousel1
 ## Ex05 Image Carousel
 ## Date:30-11-2026
+## Name: Akash A
+## Reg No:212225230008
 ## AIM
 To create a Image Carousel using React
 
